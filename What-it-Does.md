@@ -1,0 +1,9 @@
+The master alarm system performs the following three principal actions:
+
+1. Continuously scans a list of devices, checks each of them for an alarm condition, and generates an alert of the alarm condition, when present, via a Pushover notification.
+
+2. Periodically sends a notification, called a worry page, to show that the system is alive and functioning correctly.  The time between worry pages can be set from none to once every x hours.  Quiet hours are managed within the Pushover management console.
+
+3. Operate with the iPhone app to set various operating conditions, configure device operation, and show system and device status and states.
+
+A remote node operates in conjunction with it's master node.  The remote is configured with any number of sensors identical to the master.  For each remote sensor, a pseudo sensor is defined in the master's device list.  The remote device contains an index number for it's pseudo device on the master.  The remote node updates the master periodically to show that the remote is alive, and updates immediately upon an alarm condition on one of its sensors.  This remote to master update is performed via a Particle cloud published variable, the remote data stream.  The master is subscribed to this variable and calls a handler function upon receipt of this data.  The corresponding pseudo device is updated with the remote sensor's data.  When the device list is scanned, at each pass of the loop function, the remote device's alarm condition is seen, through the data copy in the pseudo device, and thus the remote alarm condition is handled by the master, just as if it were a local device.  Note that the remote may be located anywhere in the world, even mobile.
