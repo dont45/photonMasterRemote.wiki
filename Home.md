@@ -7,4 +7,4 @@ The software system is one comprehensive system than can, by the use of #defines
 
 The entire system is monitored and managed through an iPhone app written in Swift.
 
-All communication between the alarm nodes themselves and the iPhone control app is via the Particle cloud.  Alarm conditions and many other informational and configuration messages are handle by web-hook calls from the cloud to Pushover.
+All communication between the alarm nodes themselves as well as communication with the iPhone control app is via the Particle cloud.  Alarm conditions and many other informational and configuration messages are handle by web-hook calls from the cloud to Pushover.  Intercommunion with the iPhone app is done via Particle functions and variables.
