@@ -13,7 +13,7 @@ For example, the Alarm class contains a property named curState which represents
 
 * Notifier - This class handles notifications to the user.
 
-* Tank - This is a special node class which represents a home heating-oil fuel tank.  The properties contains specific tank information such as its style and diminitions
+* Tank - This is a special node class which represents a home heating-oil fuel tank.  The properties contains specific tank information such as its style and dimensions. 
 
 **Helper Classes:**
 * Parse - A general-purpose command line parser.  Used to parse the data string from a remote alarm node.
@@ -21,5 +21,11 @@ For example, the Alarm class contains a property named curState which represents
 **Classes with represent specific hardware devices:**
 * HWD - Implements the ST Microelectronics STWD100 hardware watchdog timer
 * OW - Implements a set of specific MAXIM (Dallas Semiconductor) devices such as the DS2406
+
+**Classes developed by others**
 * DS2482 - Implements the I2C to 1-Wire bus interface chip by this name
-* Adafruit_MCP9808 -
+* Adafruit_MCP9808 - Implements the I2C Precision Thermometer
+
+**C++ Standard Library Classes**
+* Std::List - Used to store list of devices and list of tripped devices
+* Std::Queue - Used to handle messages waiting to be sent to Pushover                                       
