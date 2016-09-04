@@ -1,1 +1,22 @@
 Welcome to the photonMasterRemote wiki!
+
+Like the alarm system itself, this wiki is a work in progress.  
+
+One exciting thing is that I'm working on having PCBWay make a new board.  
+The new board will have several improvements / fixes as well as new features.
+
+The major fix will be  to include pull-up resistors for the I2C bus.  Currently
+they are provided by an attached MCP9808 or simply external resistors.
+
+Enhancements will be:
+Add connection block for TX / RX pins.
+Add on-board hardware watchdog timer
+Change 1-wire bus protection diodes to SMD devices.
+
+I will be making a 'few' of these boards so if anyone is interested I may provide them at a very nominal cost.
+I might even add the SMD components if you don't have the desire / equipment to do this.
+
+Stay tuned...
+ 
+Don T.
+September 2016
