@@ -22,3 +22,14 @@ In the event that the device's alarm condition does not clear, and may not clear
 * Confirm Request
 
 All requests initiated via the iPhone app (or by any other means available, such as curl or a web page), will result in a 'secret number' being sent to you in an alert.  To have your request actually performed, you must enter the secret number in the corresponding box in the iPhone app and press 'Confirm'.  The command requested will then be executed and appropriate responses sent via Pushover alerts.  Since no command which effects the function of the alarm or describes the alarm detail can be performed without knowing this secret, which is only sent to your registered device, your alarm system environment is very secure.
+
+* Display Event List
+
+The std::map event_list contents can be viewed, via a Pushover alert, with the request "EQU".  This displays all of the outstanding (not acknowledged) alarm events.
+
+* Class Organization
+
+Event Handling is a part of class Alarm.
+The std::map event_list is a private property of the class.
+The class methods which implement alarm event handling are:
+addEntry(), ackEntry(), removeEntry() and eventsClear()
