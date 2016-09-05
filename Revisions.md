@@ -5,7 +5,7 @@ Redesign the Generation, handling and acknowledgement of alarm events.
 
 * Sensor Is Tripped
 
-Event is added to std::map<event sequence, device index>event_list, unless already in list.
+Event is added to std::map\\<event sequence, device index\>event_list, unless already in list.
 A Pushover notification of the alarm condition is sent to user.  Alert contains device name and the event sequences.  
 Any number of sensors can trip at the same time or in any sequence.  They are added to eventh_list as they trip.
 
