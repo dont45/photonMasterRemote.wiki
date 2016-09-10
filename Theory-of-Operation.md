@@ -1,6 +1,8 @@
 ### Purpose - Usefullness
 The heritage of this design is that of an intrusion alarm and temperature monitor for a vacant second home in the North country.  The intent was to develop a relatively simple hardware platform which could be built by an advanced hobbyist, and would operate to fulfill all the security requirements without the use of a third party monitoring service.  From this came several core concepts important to ensure robust monitoring.
 
+This system should prove itself to be very useful for many large and small alarm installations.  A home, a small business, and especially unusual sites are ideal candidates.  Unusual sites include your cabin in the woods, your travel trailer, and even your car, to monitor intrusion and internal temperature to protect your dog left briefly in the car.  These unusual examples are ideal candidates for the cellular powered Electron.
+
 * Reliable hardware and firmware which ensure continuous fault-free operation.  
 
 Both software and hardware watchdog timers have been incorporated into the design to perform a hard restart (reboot) in the event of a software operation failure, i.e. the software fails to service the watchdog in a timely fashion.
