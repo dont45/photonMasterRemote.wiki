@@ -5,6 +5,12 @@ Like the alarm system itself, this wiki is a work in progress.
 One exciting thing is that I'm working on having PCBWay make a new board.  
 The new board will have several improvements / fixes as well as new features.
 
+The new revision 5 board:
+
+![](http://dontphoto.zenfolio.com/img/s5/v132/p998552853-2.jpg)
+
+![](http://dontphoto.zenfolio.com/img/s7/v153/p800641952-2.jpg)
+
 The major fix will be  to include pull-up resistors for the I2C bus.  Currently
 they are provided by an attached MCP9808 or simply external resistors.
 
