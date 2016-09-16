@@ -12,3 +12,7 @@ Second Version, PCB designed on Eagle Cad, board created by PCBway
 Latest board, Working on Eagle Cad design files
 
 ![](http://dontphoto.zenfolio.com/img/s7/v153/p800641952-2.jpg)
+
+1-Wire Parasitic Sensor PCB
+
+![](http://dontphoto.zenfolio.com/img/s2/v1/p703981219-2.jpg)
