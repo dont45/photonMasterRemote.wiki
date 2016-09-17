@@ -29,4 +29,4 @@ For example, the Alarm class contains a property named curState which represents
 **C++ Standard Library Classes**
 * Std::List - Used to store list of devices and list of tripped devices
 * Std::Queue - Used to handle messages waiting to be sent to Pushover  
-* Std::Map - Used to pair command request with secret                                     
+* Std::Map - Used to pair command request with secret and event id to device index.                                
