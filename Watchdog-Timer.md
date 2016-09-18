@@ -15,3 +15,10 @@ Here is a screenshot with checkin being performed every 2 seconds, therefore res
 http://dontphoto.zenfolio.com/img/s2/v4/p75439853-3.jpg
 
 ![](http://dontphoto.zenfolio.com/img/s2/v4/p75439853-3.jpg)
+
+### Source Code for SDWD100
+
+This device is supported by class hwd.  The c++ files are in the repository for photonMasterRemote as
+hwd.h and had.cpp.
+
+The board design is shown in this wiki, hardware.
