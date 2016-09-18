@@ -21,4 +21,5 @@ http://dontphoto.zenfolio.com/img/s2/v4/p75439853-3.jpg
 This device is supported by class hwd.  The c++ files are in the repository for photonMasterRemote as
 hwd.h and had.cpp.
 
-The board design is shown in this wiki, hardware.
+The board design is shown in this wiki, hardware.  The STWD100 device, package sot123, can be seen on the 
+board at the far left, between LED1 and the reset switch.
