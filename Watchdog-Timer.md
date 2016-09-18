@@ -20,7 +20,7 @@ The photonAlarm performs the reset at the end of each loop pass.  The loop pass 
 
 ### On the Breadboard
 
-![](http://dontphoto.zenfolio.com/img/s2/v4/p888606544-2.jpg)
+![](http://dontphoto.zenfolio.com/img/s12/v170/p1016795513-3.jpg)
 
 ### Source Code for SDWD100
 
