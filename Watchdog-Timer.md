@@ -9,12 +9,14 @@ Here is a screenshot of the Saleae Logic Analyzer with checkin being performed e
 * Channel 02 is on pin WDO (reset when low).  This pin remains high, therefore no reset.
 
 ![](http://dontphoto.zenfolio.com/img/s7/v153/p180854862-3.jpg)
-Here is a screenshot with checkin being performed every 2 seconds, therefore reset.
+Here is a screenshot with checkin being performed every 2 seconds, therefore reset.  The checkin pulse on Channel 01 is late, thus a timeout and therefore the reset.
 * Channel 02 shows WDO reset pulse going low.
 
 http://dontphoto.zenfolio.com/img/s2/v4/p75439853-3.jpg
 
 ![](http://dontphoto.zenfolio.com/img/s2/v4/p75439853-3.jpg)
+
+The photonAlarm performs the reset at the end of each loop pass.  The loop pass timing sets the period to scan the sensors, and due to the constraint of the STWD100 timeout value, this should be set to 1000ms or less.  Nothing within the loop processing should inject a delay long enough to result in a loop time longer than the timeout value.
 
 ### Source Code for SDWD100
 
