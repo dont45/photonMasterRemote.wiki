@@ -18,6 +18,9 @@ http://dontphoto.zenfolio.com/img/s2/v4/p75439853-3.jpg
 
 The photonAlarm performs the reset at the end of each loop pass.  The loop pass timing sets the period to scan the sensors, and due to the constraint of the STWD100 timeout value, this should be set to 1000ms or less.  Nothing within the loop processing should inject a delay long enough to result in a loop time longer than the timeout value.
 
+### On the Breadboard
+
+![](http://dontphoto.zenfolio.com/p346369685/e3c9b1179)
 ### Source Code for SDWD100
 
 This device is supported by class hwd.  The c++ files are in the repository for photonMasterRemote as
