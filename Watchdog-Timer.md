@@ -4,12 +4,14 @@ This device, version STWD100NYWY3F, provides a watchdog time value of approximat
 which will result in a reset (pin WDO goes low), if a checkin is not performed (pin WDI toggled before timeout).
 
 Here is a screenshot of the Saleae Logic Analyzer with checkin being performed each 1 second, therefore no reset.
-Channel 00 is on pin EN (STWD100 enabled when low)
-Channel 01 is on pin WDI (checkin pulse every 1000 ms)
-Channel 02 is on pin WDO (reset when low).  This pin remains high, therefore no reset.
+* Channel 00 is on pin EN (STWD100 enabled when low)
+* Channel 01 is on pin WDI (checkin pulse every 1000 ms)
+* Channel 02 is on pin WDO (reset when low).  This pin remains high, therefore no reset.
 
 ![](http://dontphoto.zenfolio.com/img/s7/v153/p180854862-3.jpg)
 Here is a screenshot with checkin being performed every 2 seconds, therefore reset.
-Channel 02 shows WDO reset pulse going low.
+* Channel 02 shows WDO reset pulse going low.
 
 http://dontphoto.zenfolio.com/img/s2/v4/p75439853-3.jpg
+
+![](http://dontphoto.zenfolio.com/img/s2/v4/p75439853-3.jpg)
