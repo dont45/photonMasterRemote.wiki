@@ -29,3 +29,23 @@ hwd.h and had.cpp.
 
 The board design is shown in this wiki, hardware.  The STWD100 device, package sot123, can be seen on the 
 board at the far left, between LED1 and the reset switch.
+
+## Problem with Photon Reset
+
+Breadboard testing shows that the STWD100 connected to Photon RST results in a constant loop of resets.
+This problem has been resolved!  Here's how.
+
+The EN Line enables the watchdog operation quickly after power-up of STWD unless the EN line is held HIGH.
+During the Photon Startup process, until it completes and setup() runs, the D5 port floats at zero (LOW).  Since this time exceeds the watchdog timeout time, the STWD issues a reset before the Photon has completely started.
+
+Solution:  Add a 10K pullup resistor to the STWD EN line (D5).  This keeps EN High which results in STWD disabled, until the line is specifically set on, hwd.enable(), in setup().  The loop() immediately starts,
+and each loop pass performs hwd.checkin() to reset the STWD timer before it runs down and results in a reset.
+
+Channel 00 is the EN line, and as you can see here, it is held HIGH until about 3 sec. then goes LOW to enable
+the STWD device.  Nice!!!
+
+![](http://dontphoto.zenfolio.com/img/s7/v161/p9002630-3.jpg)
+
+Here's the new pullup resistor added to the board, R8, circled in red.
+
+![](http://dontphoto.zenfolio.com/img/s9/v17/p75813727-3.jpg)
