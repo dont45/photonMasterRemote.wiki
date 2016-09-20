@@ -9,9 +9,17 @@ Second Version, PCB designed on Eagle Cad, board created by PCBway
 
 ![](http://dontphoto.zenfolio.com/img/s7/v160/p872108171-2.jpg)
 
-Latest board, Working on Eagle Cad design files
+Final Schematic for board5 photonAlarm
 
-![](http://dontphoto.zenfolio.com/img/s7/v153/p800641952-2.jpg)
+![](http://dontphoto.zenfolio.com/img/s2/v4/p929747367-3.jpg)
+
+Latest board, Ready to Transmit cad files to PCBWay
+Added R8 to hold STDW100 EN high during reset
+Added J1 to disable STDW100 hardware
+
+![](http://dontphoto.zenfolio.com/img/s6/v135/p879324075-3.jpg)
+
+
 
 1-Wire Parasitic Sensor PCB
 This board is tiny 1.125 X 0.75 inch
