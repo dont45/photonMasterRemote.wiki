@@ -22,8 +22,11 @@ Added J1 to disable STDW100 hardware
 
 
 1-Wire Parasitic Sensor PCB
-This board is tiny 1.125 X 0.75 inch
+This board is tiny 1.125 X 0.75 inch, image is 2X
 
-![](http://dontphoto.zenfolio.com/img/s2/v1/p703981219-2.jpg)
+![](http://dontphoto.zenfolio.com/img/s6/v135/p309348972-3.jpg)
 
-![](http://dontphoto.zenfolio.com/img/s5/v130/p466288518-2.jpg)
+Schematic of Sensor
+
+![](http://dontphoto.zenfolio.com/img/s2/v59/p91298702-3.jpg)
+
