@@ -1,6 +1,8 @@
 Welcome to the photonMasterRemote wiki!
 
-# See What's New...photonAlarm is adding RF wireless sensors!!
+### See What's New...
+
+photonAlarm is adding RF wireless sensors!!
 
 Like the alarm system itself, this wiki is a work in progress.
 
