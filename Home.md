@@ -1,5 +1,7 @@
 Welcome to the photonMasterRemote wiki!
 
+# See What's New...photonAlarm is adding RF wireless sensors!!
+
 Like the alarm system itself, this wiki is a work in progress.
 
 One exciting thing that I'm working on is having PCBWay make a new board. I designed the board using Eagle Cad. The new board will have several improvements / fixes as well as new features.
