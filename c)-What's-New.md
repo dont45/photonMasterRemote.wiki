@@ -12,4 +12,4 @@ https://github.com/LowPowerLab/RFM69
 
 ![](http://dontphoto.zenfolio.com/img/s7/v166/p158697375-4.jpg)
 
-## The PCB Board is coming...
+## The PCB Board is coming...The SMD device will be mounted on the back side of the board.  Not much change, just a connection to SPI and an external antenna.
