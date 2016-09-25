@@ -6,8 +6,7 @@ One exciting thing that I'm working on is having PCBWay make a new board. I desi
 
 The new revision 5 board:
 
-
-
+![](http://dontphoto.zenfolio.com/img/s5/v132/p998552853-2.jpg)
 
 
 The major fix will be to include pull-up resistors for the I2C bus. Currently they are provided by an attached MCP9808 or simply external resistors.
