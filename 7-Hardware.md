@@ -21,7 +21,7 @@ Added J1 to disable STDW100 hardware
 
 Here's the PCB just back from PCBway.  Just 6 days from sending files to receipt of boards.  
 If you are going to make your own PCB's you seriously need to check out PCBway.com.
-I received 20 of these boards for $28.   
+I received 20 of these boards for $28.   The new board is on the right.  The earlier board, installed in the case, is on the left for comparison.
 
 ![](http://dontphoto.zenfolio.com/img/s6/v144/p10441506-4.jpg)
 
