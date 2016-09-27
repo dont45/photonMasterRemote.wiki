@@ -19,6 +19,12 @@ Added J1 to disable STDW100 hardware
 
 ![](http://dontphoto.zenfolio.com/img/s6/v135/p879324075-3.jpg)
 
+Here's the PCB just back from PCBway.  Just 6 days from sending files to receipt of boards.  
+If you are going to make your own PCB's you seriously need to check out PCBway.com.
+I received 20 of these boards for $28.   
+
+![](http://dontphoto.zenfolio.com/img/s6/v144/p10441506-4.jpg)
+
 
 
 1-Wire Parasitic Sensor PCB
@@ -29,4 +35,3 @@ This board is tiny 1.125 X 0.75 inch, image is 2X
 Schematic of Sensor
 
 ![](http://dontphoto.zenfolio.com/img/s2/v59/p91298702-3.jpg)
-
