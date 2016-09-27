@@ -25,7 +25,9 @@ I received 20 of these boards for $28.   The new board is on the right.  The ear
 
 ![](http://dontphoto.zenfolio.com/img/s6/v144/p10441506-4.jpg)
 
+Front and Back of new board:
 
+![](http://dontphoto.zenfolio.com/img/s7/v162/p638520954-4.jpg)
 
 1-Wire Parasitic Sensor PCB
 This board is tiny 1.125 X 0.75 inch, image is 2X
