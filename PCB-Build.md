@@ -14,3 +14,10 @@ Solder in Reflow Oven:
 After soldering in oven:
 
 ![](http://dontphoto.zenfolio.com/img/s7/v156/p664113130-3.jpg)
+
+Now Add the front-side components to PCB
+
+![](http://dontphoto.zenfolio.com/img/s12/v170/p805461241-2.jpg)
+Mask to help locate parts.  I print this, color-code the resistors by value:
+
+![](http://dontphoto.zenfolio.com/img/s4/v62/p426518955-2.jpg)
