@@ -1,5 +1,7 @@
 ## Adding SMD components to the PCB's
 
+### 1-wire sensor
+
 Add glass magnetic reed-switch to back of board.
 Solder paste applied via stencil:
 
@@ -18,6 +20,7 @@ After soldering in oven:
 Now Add the front-side components to PCB
 
 ![](http://dontphoto.zenfolio.com/img/s12/v170/p805461241-2.jpg)
+
 Mask to help locate parts.  I print this, color-code the resistors by value:
 
 ![](http://dontphoto.zenfolio.com/img/s4/v62/p426518955-2.jpg)
