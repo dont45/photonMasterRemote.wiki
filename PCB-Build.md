@@ -23,4 +23,4 @@ Now Add the front-side components to PCB
 
 Mask to help locate parts.  I print this, color-code the resistors by value:
 
-![](http://dontphoto.zenfolio.com/img/s4/v62/p426518955-2.jpg)
+![](http://dontphoto.zenfolio.com/img/s12/v175/p132474440-2.jpg)
