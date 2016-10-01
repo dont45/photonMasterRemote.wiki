@@ -7,4 +7,4 @@ First is the effect through loading on the 1-wire data line itself, and Second, 
 
 I have had versions of this sensor running for almost 20 years using R2 = 4.7K and R3 = 470K, and to my knowledge I have never detected a mis-read of the PIO, which in my case has been reed-switches on doors and windows.  During recent testing while developing the new circuit board I have received some false-reads of my test sensor.  The read cycle during testing is twice per second, or 7200 per hour, 172,800 times a day.  I have detected 4 mis-reads in about 30 days.  The read is 'tripped sensor', and sets to clear immediately, indicating a one-time misread.  
 
-![](http://dontphoto.zenfolio.com/p346369685/e33317f65)
+![](http://dontphoto.zenfolio.com/img/s2/v1/p858881893-2.jpg)
